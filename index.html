@@ -10,7 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Outfit:wght@300;400;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
     <main class="sampler-shell" aria-label="Web Audio sampler interface">
@@ -29,10 +29,23 @@
       ></section>
 
       <footer class="sampler-footer" aria-live="polite">
-        <span id="statusText">Loading samples...</span>
+        <div class="mixer-row">
+          <label class="mixer-label" for="volumeControl">Master Volume</label>
+          <input
+            class="volume-slider"
+            id="volumeControl"
+            type="range"
+            min="0"
+            max="100"
+            value="80"
+            aria-label="Master volume"
+          />
+          <span class="volume-value" id="volumeValue">80%</span>
+        </div>
+        <span class="status-text" id="statusText">Loading samples...</span>
       </footer>
     </main>
 
-    <script src="app.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
   </body>
 </html>
