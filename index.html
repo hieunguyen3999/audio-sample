@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Audio Sampler | 16-Pad Drum Machine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Outfit:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="sampler-shell" aria-label="Web Audio sampler interface">
+      <header class="sampler-header">
+        <p class="eyebrow">Web Audio Sampler</p>
+        <h1>16-Pad Drum Machine</h1>
+        <p class="helper-text">
+          Trigger pads with mouse or keys: 1-4, Q-R, A-F, Z-V
+        </p>
+      </header>
+
+      <section
+        class="pad-grid"
+        id="padGrid"
+        aria-label="Drum pad grid"
+      ></section>
+
+      <footer class="sampler-footer" aria-live="polite">
+        <span id="statusText">Loading samples...</span>
+      </footer>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
